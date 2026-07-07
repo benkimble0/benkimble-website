@@ -1,0 +1,53 @@
+BENKIMBLE.COM — PRODUCTION READY PACKAGE
+
+UPLOAD STRUCTURE
+Your repository or hosting root should show these files directly:
+
+index.html
+biography.html
+career.html
+projects.html
+international.html
+technology.html
+recommendations.html
+resume.html
+contact.html
+assets/
+projects/
+CNAME
+robots.txt
+sitemap.xml
+favicon.svg
+
+Do not upload the containing folder itself as a subfolder. Upload the contents of this folder.
+
+GITHUB PAGES
+1. Create a GitHub repository.
+2. Upload everything inside this folder.
+3. Go to Settings > Pages.
+4. Source: Deploy from a branch.
+5. Branch: main / root.
+6. In Custom domain, enter: benkimble.com
+7. Tick Enforce HTTPS once available.
+
+GODADDY DNS FOR GITHUB PAGES
+Add A records:
+Host: @  Value: 185.199.108.153
+Host: @  Value: 185.199.109.153
+Host: @  Value: 185.199.110.153
+Host: @  Value: 185.199.111.153
+
+Add CNAME:
+Host: www
+Value: YOUR-GITHUB-USERNAME.github.io
+
+CLOUDFLARE PAGES OPTION
+1. Upload this folder to GitHub.
+2. Connect Cloudflare Pages to the GitHub repo.
+3. Framework preset: None.
+4. Build command: leave blank.
+5. Output directory: /
+6. Add custom domain: benkimble.com
+
+IMPORTANT
+The CNAME file is included for GitHub Pages and contains: benkimble.com
